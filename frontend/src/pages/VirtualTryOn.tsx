@@ -1,14 +1,13 @@
 
 import Navbar from '../components/Navbar'
+import { Link } from 'react-router-dom'
 
 function VirtualTryOn() {
   return (
     <div className="virtual-page">
 
-      {/* Navigation Bar */}
       <Navbar />
 
-      {/* Virtual Try-On Content */}
       <section className="virtual-content">
         <p className="section-label">
           YOUR PERSONAL FASHION STUDIO
@@ -36,9 +35,9 @@ function VirtualTryOn() {
               body measurements.
             </p>
 
-            <button className="primary-btn">
+            <Link to="/profile" className="primary-btn">
               Create Your Avatar →
-            </button>
+            </Link>
 
             <p className="coming-soon">
               Personalized 3D experience coming soon.
