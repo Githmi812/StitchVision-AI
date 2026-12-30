@@ -23,6 +23,9 @@ function Navbar() {
         <NavLink to="/collections" onClick={() => setMenuOpen(false)}>Collections</NavLink>
         <NavLink to="/virtual-try-on" onClick={() => setMenuOpen(false)}>Virtual Try-On</NavLink>
         <NavLink to="/tailors" onClick={() => setMenuOpen(false)}>Find Tailors</NavLink>
+        <NavLink to="/profile" onClick={() => setMenuOpen(false)}>
+           My Profile
+        </NavLink>
       </div>
 
       <div className={`nav-buttons ${menuOpen ? 'nav-buttons-open' : ''}`}>
