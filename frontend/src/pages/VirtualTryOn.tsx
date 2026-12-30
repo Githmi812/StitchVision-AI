@@ -1,11 +1,10 @@
 
 import Navbar from '../components/Navbar'
-import { Link } from 'react-router-dom'
+import Avatar3D from '../components/Avatar3D'
 
 function VirtualTryOn() {
   return (
     <div className="virtual-page">
-
       <Navbar />
 
       <section className="virtual-content">
@@ -23,30 +22,25 @@ function VirtualTryOn() {
         <div className="virtual-card">
 
           <div className="avatar-placeholder">
-            <span>👩🏻</span>
-            <p>Your 3D Avatar</p>
+            <Avatar3D />
           </div>
 
           <div className="avatar-info">
-            <h2>Your Fashion Journey Starts Here</h2>
+            <h2>Your 3D Avatar</h2>
 
             <p>
-              Create a personalized avatar using your
-              body measurements.
+              Explore your personalized 3D avatar.
+              Rotate and zoom to view your avatar
+              from different angles.
             </p>
 
-            <Link to="/profile" className="primary-btn">
-              Create Your Avatar →
-            </Link>
-
             <p className="coming-soon">
-              Personalized 3D experience coming soon.
+              Your personalized fashion experience starts here.
             </p>
           </div>
 
         </div>
       </section>
-
     </div>
   )
 }

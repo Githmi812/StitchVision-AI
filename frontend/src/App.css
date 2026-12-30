@@ -1829,3 +1829,113 @@ a {
     font-size: 28px;
   }
 }
+
+/* 3D AVATAR SKIN TONE SELECTOR */
+
+.skin-selector {
+  text-align: center;
+  padding: 20px;
+}
+
+.skin-selector h3 {
+  color: #432a38;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 18px;
+}
+
+.skin-options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skin-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 10px;
+  background: white;
+  border: 1px solid #eadde3;
+  border-radius: 10px;
+  color: #432a38;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.skin-option.selected {
+  border: 2px solid #bd6285;
+  background: #fff1f5;
+}
+
+.skin-color {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+/* Smaller Skin Tone Text */
+
+.skin-selector h3 {
+  font-size: 16px;
+}
+
+.skin-option {
+  font-size: 10px;
+  padding: 8px;
+}
+
+.skin-color {
+  width: 24px;
+  height: 24px;
+}
+
+.skin-selector h3 {
+  font-size: 14px !important;
+  margin-bottom: 12px !important;
+}
+
+.skin-options .skin-option {
+  font-size: 10px !important;
+  padding: 6px 8px !important;
+  gap: 5px !important;
+}
+
+.skin-options .skin-color {
+  width: 22px !important;
+  height: 22px !important;
+}
+.skin-option span {
+  font-size: 10px !important;
+}
+
+.body-shape-selector {
+  margin: 25px 0;
+}
+
+.body-shape-selector h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.body-shape-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.body-shape-options button {
+  background: #fff0f5;
+  color: #8e4563;
+  border: 1px solid #bd6285;
+  border-radius: 20px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.body-shape-options button:hover {
+  background: #bd6285;
+  color: white;
+}
